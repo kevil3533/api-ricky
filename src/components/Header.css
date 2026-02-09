@@ -1,0 +1,77 @@
+.luxury-header {
+  background: radial-gradient(circle at top, #1a1a1a 0%, #0a0a0a 100%);
+  color: #fff;
+  padding: 0 0 100px 0;
+  font-family: 'Playfair Display', serif; /* Use a serif font for luxury */
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 80px;
+  align-items: center;
+  backdrop-filter: blur(10px);
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+.gold-text {
+  color: #d4af37; /* Luxury Gold */
+}
+
+.nav-item {
+  margin: 0 20px;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.nav-item:hover {
+  opacity: 1;
+  color: #d4af37;
+}
+
+.luxury-btn {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 10px 25px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.luxury-btn:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+.hero-content {
+  text-align: center;
+  padding-top: 80px;
+}
+
+.subtitle {
+  color: #d4af37;
+  letter-spacing: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 7rem;
+  margin: 0;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1px #fff;
+}
